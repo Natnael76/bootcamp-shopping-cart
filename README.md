@@ -5,6 +5,10 @@ A full-stack online store built during GoDaddy's 2026 Software Engineering Inter
 ![Storefront](images/store.png)
 ![Cart](images/cart.png)
 
+## Team
+
+Built by a 5-person intern team using GitHub pull requests. My contributions: the checkout page, order confirmation, cart-to-wishlist improvements, add-to-cart/wishlist toast notifications, and merging feature branches into main.
+
 ## Features
 
 - **Product catalog**: browse products and add them to the cart or wishlist
